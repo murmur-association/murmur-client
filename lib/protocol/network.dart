@@ -99,7 +99,7 @@ class NetworkInfo {
     halvingInterval: 4200000,
     maxBlockBytes: 1000000,
     burnPayoutBlocks: 2880,
-    checkpoint: Checkpoint(130800, '00000045b9cc1bf0ef71e7b9a5418b95cdd29631f6f623953b2838c1594958f1'),
+    checkpoint: Checkpoint(133100, '0000011764c52ebf1bc1c1748fe0a696db4fa23eee85d99d5c9e35a968183052'),
   );
 
   static const demo = NetworkInfo(
