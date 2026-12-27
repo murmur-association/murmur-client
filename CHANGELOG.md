@@ -2,6 +2,12 @@
 
 Newest first. Each release is a `vX.Y.Z` tag matching `version` in `pubspec.yaml`; see [README](README.md#releases-and-deployment). Entries marked **Breaking** need action from users.
 
+## v0.10.56: checkpoint refresh (2026-12-27)
+
+No protocol or network change.
+
+- **Changed: the testnet checkpoint** is now block 162,000, refreshed from the live network by the scheduled release.
+
 ## v0.10.55: checkpoint refresh (2026-12-26)
 
 No protocol or network change.
